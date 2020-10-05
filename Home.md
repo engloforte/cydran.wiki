@@ -18,10 +18,14 @@ Setup:
 1. ***``Channel Name``*** - string defining the channel name
 1. ***``Invoke Function``*** - when an object recieves a message from the pubSub system, it calls the invoke function passing the payload as a parameter.
 
+	this.on("messageType").forChannel("channelName").invoke(this.myInvokeFunction);
+
 Calling
 1. ***``Message Type``*** - string defining the messageType
 1. ***``Channel Name``*** - string defining the channel name
 1. ***``Payload``*** - can be any object, a number, string, array, object
+
+	this.broadcast("channelName", "messageType", { payloadProperty1: 'prop1'});
 
 Observations:
 
