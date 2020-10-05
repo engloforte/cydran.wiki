@@ -97,8 +97,6 @@ Observations:
 	
 	``c:onclick="m().myFunction()"``
 
-	``
-
 ### Template Construction
 
 	``c:hidden``
