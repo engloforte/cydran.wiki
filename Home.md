@@ -6,9 +6,9 @@
 ### ???
 
 1. Messaging
-2. Templatization
-3. Registry
-4. Initialization
+1. Templatization
+1. Registry
+1. Initialization
 
 ## Messaging
 
