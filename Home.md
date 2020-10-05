@@ -31,8 +31,8 @@ Observations:
 
 * parameter positions are switched in the wiring and the broadcasting.
 
-		broadcastGlobally("channelName", "messageType", payload)
-		on.('messageType').forChannel('channelName').invoke(fn);
+		broadcastGlobally("**channelName**", "_messageType_", payload)
+		on.('_messageType_').forChannel('**channelName**').invoke(fn);
 
 * Messages are handled immediately
 * Invoke Functions return value will always be lost (so don't try to return a value)
