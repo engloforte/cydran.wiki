@@ -26,7 +26,7 @@ Calling
 1. ***``Channel Name``*** - string defining the channel name
 1. ***``Payload``*** - can be any object, a number, string, array, object
 
-		this.broadcast("channelName", "messageType", { payloadProperty1: 'prop1'});
+		this.broadcastGlobally("channelName", "messageType", { payloadProperty1: 'prop1'});
 
 Observations:
 
