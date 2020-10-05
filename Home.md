@@ -100,7 +100,7 @@ Observations:
 
 	``c:hidden``
 
-	``c:model``
+	``c:model`` - This syncs the elements "value" property to a variable in cydran model.  Every time the digest cycle is triggered, this is updated.
 
 	``c:style``
 
