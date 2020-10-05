@@ -29,8 +29,10 @@ Calling
 
 Observations:
 
+* parameter positions are switched in the wiring and the broadcasting.
 * Messages are handled immediately
 * Invoke Functions return value will always be lost (so don't try to return a value)
+* Example:
 
 		class myClass extends Component {
 			constructor() {
