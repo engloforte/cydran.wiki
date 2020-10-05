@@ -3,7 +3,6 @@
 ## Critial Javascript Principles
 
 ### Immutable Data
-### ???
 
 1. Messaging
 1. Templatization
