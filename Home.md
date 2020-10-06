@@ -99,13 +99,16 @@ Observations:
 
 ### Template Construction
 
-	``c:hidden``
+	``c:hidden`` - if this evaluates to true, the element is hidden
 
 	``c:model`` - This syncs the elements "value" property to a variable in cydran model.  Every time the digest cycle is triggered, this is updated.
 
-	``c:style``
+	``c:style`` - Adds styles to the elements style property.  Elements are added from a key, value pair of object keys.
+
+	{ 'styleToAdd1': booleanExpToAddStyleToAdd1, 'styleToAdd2': booleanExpToAddStyleToAdd1 }
 
 	``c:class``
+	{ 'classToAdd1': booleanExpToAddClassToAdd1, 'classToAdd2': booleanExpToAddClassToAdd1 }
 
 	``c:``
 
