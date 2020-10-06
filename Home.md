@@ -99,7 +99,11 @@ Observations:
 
 ### Template Construction
 
-	``c:hidden`` - if this evaluates to true, the element is hidden
+* <a id="exp-hidden"></a>***``c:hidden``*** - if this evaluates to true, the element is hidden
+
+
+		// span is removed from the DOM when m().name.nick.length == 0
+		<span c:hidden="m().name.nick.length > 0">{{m().name.nick}}<br /></span>
 
 	``c:model`` - This syncs the elements "value" property to a variable in cydran model.  Every time the digest cycle is triggered, this is updated.
 
@@ -160,9 +164,6 @@ Observations:
 
 		<input type="text" c:model="m().post.title" />
 
-* <a id="exp-hidden"></a>***``c:hidden``*** - The parent node will be marked "hidden" (html boolean attribute) based on the evaluation of the attribute value.
-
-		<span c:hidden="m().name.nick.length > 0">{{m().name.nick}}<br /></span>
 
 * <a id="exp-if"></a>***``c:if``*** - Certain user stories may express requirements that exceed the capability of default HTML visble or hidden attributes.  Removal of a node from the DOM may be desireable while maintaining a reference/bookmark to desired location of placement if circumstances change.
 
