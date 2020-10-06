@@ -102,8 +102,14 @@ Observations:
 * <a id="exp-hidden"></a>***``c:hidden``*** - if this evaluates to true, the element is hidden
 
 
-		// span is removed from the DOM when m().name.nick.length == 0
-		<span c:hidden="m().name.nick.length > 0">{{m().name.nick}}<br /></span>
+		// a "hidden" property is added to the span element when m().name.nick.length == 0
+		<span c:hidden="m().name.nick.length < 1">{{m().name.nick}}<br /></span>
+
+		// As Rendered in DOM when name.nick = "Goose"
+		<span>Goose<br /></span>
+
+		// As Rendered in DOM when name.nick = ""
+		<span hidden><br /></span>
 
 	``c:model`` - This syncs the elements "value" property to a variable in cydran model.  Every time the digest cycle is triggered, this is updated.
 
