@@ -110,11 +110,64 @@ Observations:
 	``c:class``
 	{ 'classToAdd1': booleanExpToAddClassToAdd1, 'classToAdd2': booleanExpToAddClassToAdd1 }
 
-	``c:``
 
-	``c:if``
+* <a id="exp-custom"></a>***``pfx:[custom]``*** - use of custom [ElementMediator](#concept-elemmed) functionality is availble by extending the Cydran ElementMediator.
 
-	``c:if``
+		<div pfx:markdown="m().mdvalue"></div>
+
+* <a id="exp-on"></a>***``pfx:on[event]``*** - support of any/all event types is determined by the hardware and browser of the runtime platform. Access to the [raw Javascript event](#concept-reserved) is available through explicit argument or reference.
+
+		<input type="text" pfx:onblur="m().doWork()" value="{{m().variable}}"></input>
+		<!-- or -->
+		<a pfx:onclick="m().doWork($event)">Some Link</a>
+
+* <a id="exp-id"></a>***``pfx:id``*** - creates a programatic reference to the HTML element the attribute is attached to in a component scoped map for later use inside component logic to help avoid messy or expensive DOM traversals later in the component [lifecycle](#lifecycle).
+
+		<input type="text" pfx::model="{{m().address.lastName}}" pfx:id="lastName" />
+
+	Accessible in the component logic as:
+
+		public focusLastName(): void {
+			this.forElement("lastName").focus();
+    	}
+
+* <a id="exp-checked"></a>***``pfx:checked``*** - Will the form element (usually radio or checkbox) express a checked status
+
+		<input type="checkbox"
+			pfx:checked="!m().lineEditable"
+			pfx:onchange="m().toggleLineEditable()" />
+
+* <a id="exp-class"></a>***``pfx:class``*** - The named class (ie. populated) will be added to the HTML "class" attribute if the expression (ie. m().items.length > 0) evaluates "truthy"
+
+		<ul pfx:class="{populated: m().items.length > 0}"></ul>
+
+* <a id="exp-class"></a>***``pfx:enabled``*** - HTML "enabled" boolean attribute added or removed based on expression evaluation
+
+		<button pfx:onclick="m().load()" pfx:enabled="!m().loading">Run</button>
+* <a id="exp-class"></a>***``pfx:readonly``*** -
+
+		<input type="text"
+			pfx:readonly="!m().lineEditable"
+			pfx:model="m().address.postalCode" />
+* <a id="exp-style"></a>***``pfx:style``*** - CSS style as expressed in evaluated expression inserted into local HTML "style" attribute.
+
+		<div class="container column"
+			pfx:style="{border: '1px solid', borderColor: m().color}"></div>
+* <a id="exp-forcefocus"></a>***``pfx:force-focus``*** - force focus on a specific DOM element.
+
+		<input type="text" pfx:force-focus="m().focusForced">
+* <a id="exp-model"></a>***``pfx:model``*** - Any modification of the value of the input type will be propagated to the model and visa versa.  Model representations with more than one possible value, such as a multi-select list, should be represented as an Array object.  (See [``pfx:each``](#exp-each) and [``item``](#exp-value))
+
+		<input type="text" pfx:model="m().post.title" />
+
+* <a id="exp-hidden"></a>***``pfx:hidden``*** - The parent node will be marked "hidden" (html boolean attribute) based on the evaluation of the attribute value.
+
+		<span pfx:hidden="m().name.nick.length > 0">{{m().name.nick}}<br /></span>
+
+* <a id="exp-if"></a>***``pfx:if``*** - Certain user stories may express requirements that exceed the capability of default HTML visble or hidden attributes.  Removal of a node from the DOM may be desireable while maintaining a reference/bookmark to desired location of placement if circumstances change.
+
+		<div pfx:if="!m().hideImage"><img src="pathtoimg.jpg" /></div>
+
 
 
 ***NOTE: Templates are processed by the browser's Parser so any syntax that the Parser does not understand will loose meaning.  Where this becomes apparent quickly is IE11 does not unerstand the element `<template>`, so in order to use the element `<template>` a polyfill is required.***
