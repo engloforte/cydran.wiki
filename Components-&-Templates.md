@@ -28,9 +28,14 @@ Although the 2 components above display exactly the same, the second template us
 
 Template Syntax:
      {{ ... }}
+
 [[ ... ]]
+
 m() or model()
+
 v() or value()
+
+
 
 The Cydran Component converts templates into a renderable DOM structure and then push into the web document.  Templates are often usually, but can be DOM elements as well. Only string will be discussed here.
 
