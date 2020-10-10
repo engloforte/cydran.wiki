@@ -1,3 +1,11 @@
+## Components
+
+The Component's job is to populate the template and pass it to the web page to be rendered.  The only requirement for a Component is that it has a template.  
+
+
+
+
+
 ## Templates
 Templates are strings that Cydran converts into a renderable DOM structure and then push into the web document.  During the rendering process Curran first processes all aliases and decoratersevaluating all  by evaluating cydran aliases. 
 
