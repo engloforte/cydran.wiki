@@ -5,7 +5,7 @@ Messaging allows Components and other Javascript Objects to communicate.  When a
 Minimum Requirements:
 
 1) Access to the pubSub Object (part of every component)
-1) One or more listeners (usually "wired-up" in the component constructor)
+1) One or more listener functions (usually "wired-up" in the component constructor)
 1) One or more transmissions
 
 Parts of a Message:
