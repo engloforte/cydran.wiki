@@ -1,6 +1,8 @@
 ## Messaging
 
-Messaging allows Components and other Javascript Objects to communicate.  When a message is broadcast, its payload is passed to all wired-up functions.  
+Messaging allows Components and other Javascript Objects to communicate.  When a message is broadcast, it **immediately ** executes all registered functions.  The payload is passed from the 
+
+?? If the payload is modified by one of the first functions, do the later functions get the modified payload? Or does each function get a copy of the payload? ??
 
 Minimum Messaging System Requirements:
 
