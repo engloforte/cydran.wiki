@@ -6,9 +6,14 @@
 
 Messaging allows Components and other Javascript Objects to communicate and requires 3 pieces:
 
-1) a pubSub Object, (part of every component)
-2) a messaging command (message, broadcast or broadcastGloablly)  
-3) listeners 
+1) One pubSub Object, (part of every component)
+1) One or more messaging command (message, broadcast or broadcastGloablly)  
+1) One or more listeners
+
+Each message has 3 pieces:
+1) MessageType or Command
+1) Message Channel
+1) Payload
 
 [Registry](https://github.com/engloforte/cydran/wiki/Registry)
 
