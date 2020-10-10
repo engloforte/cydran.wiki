@@ -19,7 +19,7 @@ For messages to be routed correctly, they are "wired" to a function.  the Pubsub
 
 Example Fragment:
 
-		class extends cydran.Component(
+		myClass extends cydran.Component(
 			constructor() {
 				...
 				// Typical wire-up construction
