@@ -38,13 +38,13 @@ Example Fragment:
 There are 3 types of broadcasts: message, broadcast and broadcastGlobally. 
 "message" is used focus communication directly at a Component.  
 
-		// only myObject will recieve the messages
+		// only myObject will recieve the message
 		myObject.message("channelName", "messageType", { payloadProperty1: 'prop1'});
 
 "broadcastGlobally" is used to message ALL components. 
 
 
-		// only myObject will recieve the messages
+		// all Components will the message
 		this.broadcastGlobally("channelName", "messageType", { payloadProperty1: 'prop1'});
 
 Parts of a Message:
