@@ -10,12 +10,6 @@ Minimum Requirements:
 1) One or more listener functions (usually "wired-up" in the component constructor)
 1) One or more transmissions
 
-Parts of a Message:
-
-1) MessageType: String
-1) Channel: String
-1) Payload: Any Object
-
 ### Wire-Up
 For messages to be routed correctly, they are "wired" to a function.  the Pubsub object converts Message/Channel pair into an executing function and passes along the payload.
 
@@ -39,6 +33,13 @@ For messages to be routed correctly, they are "wired" to a function.  the Pubsub
 			}
 		}
 				
+
+Parts of a Message:
+
+1) MessageType: String
+1) Channel: String
+1) Payload: Any Object
+
 
 Calling
 1. ***``Message Type``*** - string defining the messageType
