@@ -1,6 +1,6 @@
 ## Messaging
 
-Messaging allows Components and other Javascript Objects to communicate.  When a message is broadcast, it **immediately ** executes all registered functions.  The payload is passed to each function as its only parameter.
+Messaging allows Components and other Javascript Objects to communicate.  When a message is broadcast, it **immediately ** executes all registered functions.  The function's only parameter is the payload from the message.
 
 Minimum Messaging System Requirements:
 
