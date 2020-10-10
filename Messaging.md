@@ -8,7 +8,7 @@ Minimum Requirements:
 
 1) Access to the pubSub Object (part of every component)
 1) One or more listener functions (usually "wired-up" in the component constructor)
-1) One or more transmissions
+1) One or more broadcasts
 
 ### Wire-Up
 For messages to be routed correctly, they are "wired" to a function.  the Pubsub object converts Message/Channel pair into an executing function and passes along the payload.
