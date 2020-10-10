@@ -16,6 +16,7 @@ Components are the building blocks of the web page in Cydran.  They have one job
 
 In order for cydran to work with other objects, they must only work on the DOM elements they are given.  The initialization accepts a single dom element.  all cydran rendering happens withing that one element.  A stage is isolated and only knows about what is inside.  It cannot see what is outside of the initalizing element.  Stage Initialization typically follows the following build process: 1) provide a DOM element 2) setup logging level 3) load registry with objects 4) Initialize startup objects 5) Build the stage 6) Display (or Start) the stage.
 
+[Cydran Overview](https://github.com/cydran/cydran/wiki/Overview)
 ## Critical Javascript Principles
 
 ### Immutable Data
