@@ -4,7 +4,7 @@
 
 ### Immutable Data
 
-1. Messaging
+1. [Messaging](https://github.com/engloforte/cydran/wiki/1.0-Messaging)
 1. Templatization
 1. Registry
 1. Initialization
