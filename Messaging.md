@@ -13,7 +13,7 @@ For messages to be routed correctly, they are "wired" to a function.  the Pubsub
 
 1. ***``Message Type``*** - string
 1. ***``Channel Name``*** - string
-1. ***``Invoke Function``*** - function to execute (payload from caller passed as only parameter)
+1. ***``Invoke Function``*** - function to execute (ex function signature: myFunction(payload))
 
 		this.on('messageType').forChannel('channelName').invoke(this.myFunction);
 
