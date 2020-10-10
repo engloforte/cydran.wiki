@@ -2,7 +2,7 @@
 
   Basic Messaging requires:
 
-Setup:
+Wire-Up:
 1. ***``Message Type``*** - string defining the messageType
 1. ***``Channel Name``*** - string defining the channel name
 1. ***``Invoke Function``*** - when an object receives a message from the pubSub system, it calls the invoke function passing the payload as a parameter.
