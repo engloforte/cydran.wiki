@@ -70,8 +70,6 @@ Observations:
 			constructor() {
 				super(TEMPLATE_STRING);
 				
-				// listening for direct messages
-				this.on("messageType").invoke(this.myInvokeFunction);
 				// listening for broadcast messages
 				this.on("messageType").forChannel("channelName").invoke(this.myInvokeFunction);
 			}
