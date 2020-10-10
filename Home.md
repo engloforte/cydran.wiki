@@ -16,6 +16,10 @@ Components are the building blocks of the web page in Cydran.  They have one job
 
 In order for cydran to work with other objects, they must only work on the DOM elements they are given.  The initialization accepts a single dom element.  all cydran rendering happens withing that one element.  A stage is isolated and only knows about what is inside.  It cannot see what is outside of the initalizing element.  Stage Initialization typically follows the following build process: 1) provide a DOM element 2) setup logging level 3) load registry with objects 4) Initialize startup objects 5) Build the stage 6) Display (or Start) the stage.
 
+[Digest Cycle]
+
+The digest cycle is what ensures the Component and Rendered Template to stay in sync.  For example, if a variable in the component changes, it needs to be reflected in the Rendered Template.  If an input box is modified, then the Component's value needs to be updated.  The digest cycle is what Cydran uses to ensure that both are continually in sync.
+
 [Cydran Overview](https://github.com/cydran/cydran/wiki/Overview)
 ## Critical Javascript Principles
 
