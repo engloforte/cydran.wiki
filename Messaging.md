@@ -55,7 +55,7 @@ Parts of a Message:
 
 		this.broadcastGlobally("channelName", "messageType", { payloadProperty1: 'prop1'});
 
-Observations:
+### Observations
 
 * parameter positions are switched in the wiring and the broadcasting.
 
