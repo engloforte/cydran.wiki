@@ -4,6 +4,8 @@
 
 ### Wire-Up
 For messages to be routed correctly, they are "wired" to a function.  the Pubsub object converts Message/Channel pair into an executing function and passes along the payload.
+
+	this.on('messageType').forChannel('channelName').invoke(this.myFunction);
 1. ***``Message Type``*** - string defining the messageType
 1. ***``Channel Name``*** - string defining the channel name
 1. ***``Invoke Function``*** - when an object receives a message from the pubSub system, it calls the invoke function passing the payload as a parameter.
