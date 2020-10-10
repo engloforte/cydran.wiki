@@ -1,6 +1,6 @@
-## Components
-
 The Component's job is to populate its template which the browser subsequently renders.  A component requires one "static" template. Although the template placeholders may be modified during the life of the component, the template is never modified after component instantiation.
+
+A user defined Component is an extension of a Cydran Component and is made up of a Template (Visible) and Code (Invisible).
 
 The example below is a bare bones template that will just display "Hello World".
 
@@ -13,16 +13,24 @@ The example below is a bare bones template that will just display "Hello World".
 		}
 
 
-## Components & Templates & Regions
+## Components and Templates with Variables
 
-A Component the cydran object that controls the HTML that the user sees.  A user Component is an extension of a Cydran Component and is made up of a Template (Visible) and Code (Invisible).
-
-		MyComponent extends cydran.Component {
+		HelloWorld extends cydran.Component {
 			constructor() {
-				let MyTemplate = "<div></div>";
+				let MyTemplate = "<div>{{m().myMessage}}</div>";
 				super(Mytemplate); 
+				this.myMessage = "Hello World"
 			}
 		}
+
+Although the 2 components above display exactly the same, the second template uses the {{m().myMessage}} to display the data stored in this.myMessage.
+
+
+Template Syntax:
+     {{ ... }}
+[[ ... ]]
+m() or model()
+v() or value()
 
 The Cydran Component converts templates into a renderable DOM structure and then push into the web document.  Templates are often usually, but can be DOM elements as well. Only string will be discussed here.
 
