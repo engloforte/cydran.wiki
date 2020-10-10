@@ -1,6 +1,6 @@
 ## Components
 
-The Component's job is to populate its template which the browser subsequently renders.  A component requires one "static" template. Although the template placeholders are modified during the life of the component, the template is never modified after component instantiation.
+The Component's job is to populate its template which the browser subsequently renders.  A component requires one "static" template. Although the template placeholders may be modified during the life of the component, the template is never modified after component instantiation.
 
 The example below is a bare bones template that will just display "Hello World".
 
