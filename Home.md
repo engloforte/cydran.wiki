@@ -1,6 +1,6 @@
 # Cydran
 
-## Cydran Basics
+## The Basics
 
 [Messaging](https://github.com/engloforte/cydran/wiki/Messaging) 
 
