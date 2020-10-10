@@ -34,7 +34,7 @@ Observations:
 	
 	Unacceptable Templates
 	
-	* ``<div></div><div></div>``
+	* ``<div></div> <div></div>``
 	
 
 1. Templates evaluate ***``Aliases``*** 
