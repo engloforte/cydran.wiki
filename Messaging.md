@@ -37,15 +37,9 @@ Example Fragment:
 
 Parts of a Message:
 
-1) MessageType: String
-1) Channel: String
-1) Payload: Any Object
-
-
-Calling
-1. ***``Message Type``*** - string defining the messageType
-1. ***``Channel Name``*** - string defining the channel name
-1. ***``Payload``*** - can be any object, a number, string, array, object
+1. ***``Message Type``*** - string
+1. ***``Channel Name``*** - string
+1. ***``Payload``*** - any object (number, string, array, object, ...)
 
 		this.broadcastGlobally("channelName", "messageType", { payloadProperty1: 'prop1'});
 
