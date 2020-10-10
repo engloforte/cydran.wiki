@@ -1,5 +1,7 @@
 ## Messaging
 
+Messaging allows Components and other Javascript Objects to communicate.  When a message is broadcast, its payload is passed to all wired-up functions.  
+
 Minimum Messaging System Requirements:
 
 1) Access to the pubSub Object (part of every component)
