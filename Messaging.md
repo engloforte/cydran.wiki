@@ -2,7 +2,7 @@
 
 Messaging allows Components and other Javascript Objects to communicate.  When a message is broadcast, it **immediately ** executes all registered functions.  The function's only parameter is the payload from the message.
 
-Minimum Messaging System Requirements:
+Minimum Requirements:
 
 1) Access to the pubSub Object (part of every component)
 1) One or more listeners (usually "wired-up" in the component constructor)
