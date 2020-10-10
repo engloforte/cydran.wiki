@@ -1,6 +1,17 @@
 ## Components
 
-The Component's job is to populate the template and pass it to the web page to be rendered.  The only requirement for a Component is that it has a template.  
+The Component's job is to populate its template which the browser subsequently renders.  A component requires one "static" template. Although the template placeholders are modified during the life of the component, the template is never modified after component instantiation.
+
+The example below is a bare bones template that will just display "Hello World".
+
+		// Simple Hello World Component
+		HelloWorld extends cydran.Component {
+			constructor() {
+				let MyTemplate = "<div>Hello World</div>";
+				super(Mytemplate); 
+			}
+		}
+
 
 ## Components & Templates & Regions
 
