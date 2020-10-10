@@ -8,7 +8,7 @@ Minimum Requirements:
 1) One or more listener functions (usually "wired-up" in the component constructor)
 1) One or more transmissions (message, broadcast or broadcastGlobally)
 
-### Wire-Up
+### The Wire-Up
 For messages to be routed correctly, they are "wired" to a function.  the Pubsub object converts Message/Channel pair into an executing function and passes along the payload.
 
 	this.on('messageType').forChannel('channelName').invoke(this.myFunction);
@@ -31,6 +31,8 @@ For messages to be routed correctly, they are "wired" to a function.  the Pubsub
 			}
 		}
 				
+
+### The Broadcast
 
 Parts of a Message:
 
