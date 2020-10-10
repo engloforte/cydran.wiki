@@ -5,11 +5,11 @@
 ### Wire-Up
 For messages to be routed correctly, they are "wired" to a function.  the Pubsub object converts Message/Channel pair into an executing function and passes along the payload.
 
-		this.on('messageType').forChannel('channelName').invoke(this.myFunction);
+	this.on('messageType').forChannel('channelName').invoke(this.myFunction);
 
 1. ***``Message Type``*** - string
 1. ***``Channel Name``*** - string
-1. ***``Invoke Function``*** - function to execute with payload as only parameter
+1. ***``Invoke Function``*** - function to execute (payload from caller passed as only parameter)
 
 
 		class extends cydran.Component(
