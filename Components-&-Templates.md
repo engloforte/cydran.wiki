@@ -13,7 +13,8 @@ A Component the cydran object that controls the HTML that the user sees.  A user
 			}
 		}
 
-Templates are (usually) strings that the Cydran Component converts into a renderable DOM structure and then push into the web document.  
+The Cydran Component converts templates into a renderable DOM structure and then push into the web document.  Templates are often usually, but can be DOM elements as well. Only string will be discussed here.
+
 Templates are static and are processed using super during component construction.  I like to think of the Template and Component as a Coin with a Front (Template) and Back (Component), because the component controls the Template.  Another analogy to to call the Template a puppet and the Component is the puppet master;
 
 Regions in Template: Regions are template areas that hold other components.  A component can be placed, removed or swapped within a region. To extend the Puppet analogy, the puppet master can't remove the puppets hand, rather the puppet master places something (or nothing) into the puppets hand.  
