@@ -4,13 +4,16 @@
 
 [Messaging](https://github.com/engloforte/cydran/wiki/Messaging) 
 
-Messaging allows Components and other Javascript Objects to communicate and requires 3 pieces:
+Messaging allows Components and other Javascript Objects to communicate.
 
-1) One pubSub Object, (part of every component)
+The Messaging system requires:
+
+1) Access to the pubSub Object (part of every component)
 1) One or more messaging command (message, broadcast or broadcastGloablly)  
 1) One or more listeners
 
-Each message has 3 pieces:
+Pieces of a Message:
+
 1) MessageType or Command
 1) Message Channel
 1) Payload
