@@ -1,6 +1,17 @@
 ## Messaging
 
-  Basic Messaging requires:
+Minimum Messaging System Requirements:
+
+1) Access to the pubSub Object (part of every component)
+1) One or more listeners (usually "wired-up" in the component constructor)
+1) One or more transmissions
+
+Parts of a Message:
+
+1) MessageType: String
+1) Channel: String
+1) Payload: Any Object
+
 
 ### Wire-Up
 For messages to be routed correctly, they are "wired" to a function.  the Pubsub object converts Message/Channel pair into an executing function and passes along the payload.
