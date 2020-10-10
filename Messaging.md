@@ -1,8 +1,6 @@
 ## Messaging
 
-Messaging allows Components and other Javascript Objects to communicate.  When a message is broadcast, it **immediately ** executes all registered functions.  The payload is passed from the 
-
-?? If the payload is modified by one of the first functions, do the later functions get the modified payload? Or does each function get a copy of the payload? ??
+Messaging allows Components and other Javascript Objects to communicate.  When a message is broadcast, it **immediately ** executes all registered functions.  The payload is passed to each function as its only parameter.
 
 Minimum Messaging System Requirements:
 
@@ -89,3 +87,4 @@ Observations:
 	// An example of sending a message directly to the parent.
 	this.parent.getParent().message('messageType? or channelName?', "digest");
 
+?? If the payload is modified by one of the first functions, do the later functions get the modified payload? Or does each function get a copy of the payload? ??
