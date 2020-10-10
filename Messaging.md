@@ -2,7 +2,7 @@
 
 Messaging allows Components and other JavaScript Objects to communicate.  When a message is broadcast, it **immediately ** executes all registered functions.  If no functions are registered, no functions are executed. The function's only parameter is the payload from the message.
 
-Conceptually, PubSub stores the message/channel key and the listener function in a list. When a broadcast happens, PubSub iterates the list looking for matching message/channels.  For each message/channel match it executes the corresponding listener function with the payload as the parameter.
+Conceptually, PubSub stores the message/channel key and the listener function in a list. When a broadcast happens, PubSub iterates the list looking for matching message/channels.  For each message/channel match it executes the corresponding listener function with the message payload as the function's parameter.
 
 Minimum Requirements:
 
