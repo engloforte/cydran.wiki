@@ -2,19 +2,19 @@
 
 ## Cydran Basics
 
-1. [Messaging](https://github.com/engloforte/cydran/wiki/Messaging) 
+[Messaging](https://github.com/engloforte/cydran/wiki/Messaging) 
 
 Messaging allows Components and other Javascript Objects to communicate.  Messaging is based on 1) a pubSub Object, (part of every component), 2) a messaging command (message, broadcast or broadcastGloablly)  and 3) listeners 
 
-1. [Registry](https://github.com/engloforte/cydran/wiki/Registry)
+[Registry](https://github.com/engloforte/cydran/wiki/Registry)
 
 The Registry allows objects to request new objects without concern for configuring or maintaining the requested object.  Although there are multiple ways to register items, the withSingletons and withPrototype are of note, because withPrototype gives you a brand new object every time, while withSingleton holds on to the object the first time it is created and always gives you back the same object.
 
-1. [Components & Templates](https://github.com/engloforte/cydran/wiki/Components-&-Templates)
+[Components & Templates](https://github.com/engloforte/cydran/wiki/Components-&-Templates)
 
 Components are the building blocks of the web page in Cydran.  They have one job and one job only.  It is to fill the template with javascript data and render it to the web page.  In order to do this, they listen for messages, and then take the payload from the message and update their javascript and then render the updates to the web page.
 
-1. [Stage Initialization](https://github.com/engloforte/cydran/wiki/Stage-Initialization)
+[Stage Initialization](https://github.com/engloforte/cydran/wiki/Stage-Initialization)
 
 In order for cydran to work with other objects, they must only work on the DOM elements they are given.  The initialization accepts a single dom element.  all cydran rendering happens withing that one element.  A stage is isolated and only knows about what is inside.  It cannot see what is outside of the initalizing element.  Stage Initialization typically follows the following build process: 1) provide a DOM element 2) setup logging level 3) load registry with objects 4) Initialize startup objects 5) Build the stage 6) Display (or Start) the stage.
 
