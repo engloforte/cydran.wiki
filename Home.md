@@ -12,7 +12,7 @@ The Registry allows objects to request new objects without concern for configuri
 
 Components are the building blocks of the web page in Cydran.  They have one job and one job only.  It is to fill the template with javascript data and render it to the web page.  In order to do this, they listen for messages, and then take the payload from the message and update their javascript and then render the updates to the web page.
 
-[Stage Initialization](https://github.com/engloforte/cydran/wiki/Stage-Initialization)
+[The Stage](https://github.com/engloforte/cydran/wiki/Stage-Initialization)
 
 In order for cydran to work with other objects, they must only work on the DOM elements they are given.  The initialization accepts a single dom element.  all cydran rendering happens withing that one element.  A stage is isolated and only knows about what is inside.  It cannot see what is outside of the initalizing element.  Stage Initialization typically follows the following build process: 1) provide a DOM element 2) setup logging level 3) load registry with objects 4) Initialize startup objects 5) Build the stage 6) Display (or Start) the stage.
 
