@@ -14,11 +14,18 @@
 
 	``c:style`` - Adds styles to the elements style property.  Elements are added from a key, value pair of object keys.
 
-	{ 'styleToAdd1': booleanExpToAddStyleToAdd1, 'styleToAdd2': booleanExpToAddStyleToAdd1 }
+		{ 'styleToAdd1': booleanExpToAddStyleToAdd1, 'styleToAdd2': booleanExpToAddStyleToAdd1 }
 
 	``c:class``
 
-	{ 'classToAdd': true, 'classToSkip': false, 'classWhenValIsFive': m().val==5 }
+		{ 'classToAdd': true, 'classToSkip': false, 'class-When-Val-Is-Five': m().val==5 }
+
+		// When val == 0 html renders
+		<div class="classToAdd"></div>
+
+		// When val == 5 html renders
+		<div class="classToAdd class-When-Val-Is-Five"></div>
+		
 
 
 * <a id="exp-custom"></a>***``c:[custom]``*** - use of custom [ElementMediator](#concept-elemmed) functionality is availble by extending the Cydran ElementMediator.
