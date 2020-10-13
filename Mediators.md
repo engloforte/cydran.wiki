@@ -30,10 +30,17 @@
 		<div c:class="{ classWhenValIsFive: m().val==5, 'when-greater_than-5': m().val>5 }"></div>
 
 		// When val == 5 html renders
-		<div class="classToAdd classWhenValIsFive when-greater_than-5"></div>
+		<div class="classWhenValIsFive"></div>
 
 		// When val == 6 html renders
-		<div class="classToAdd when-greater_than-5"></div>
+		<div class="when-greater_than-5"></div>
+
+		// Can be combine with the regular class property
+		<div class="myClass" c:class="{ cydranClass: m().val==5 }></div>
+
+		// When val==5 it renders
+		<div class="myClass classWhenValIsFive"></div>
+
 		
 
 
