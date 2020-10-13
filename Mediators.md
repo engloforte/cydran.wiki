@@ -26,6 +26,7 @@
 		<div class="classToAdd"></div>
 
 
+
 		// Notice the single quotes around 'when-greater_than-5'
 		// This is because the parser will evaluate 'when' - 'greater_than' - 5 and error out.
 		<div c:class="{ classWhenValIsFive: m().val==5, 'when-greater_than-5': m().val>5 }"></div>
@@ -35,6 +36,7 @@
 
 		// When val == 6 html renders
 		<div class="when-greater_than-5"></div>
+
 
 
 		// Can be combine with the regular class property
