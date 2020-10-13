@@ -24,7 +24,7 @@
 		// Skips classToSkip because expression is false
 		<div c:class="{ classToAdd: true, classToSkip: false}"></div>
 
-		// Renders
+		// HTML Renders
 		<div class="classToAdd"></div>
 
 	Typical
@@ -33,10 +33,10 @@
 		// This is because the parser will evaluate 'when' - 'greater_than' - 5 and error out.
 		<div c:class="{ classWhenValIsFive: m().val==5, 'when-greater_than-5': m().val>5 }"></div>
 
-		// When val == 5 html renders
+		// When val == 5 HTML renders
 		<div class="classWhenValIsFive"></div>
 
-		// When val == 6 html renders
+		// When val == 6 HTML renders
 		<div class="when-greater_than-5"></div>
 
 
@@ -45,7 +45,7 @@
 		// Can be combine with the regular class property
 		<div class="myClass" c:class="{ cydranClass: m().val==5 }></div>
 
-		// When val==5 it renders
+		// When val==5 HTML renders
 		<div class="myClass classWhenValIsFive"></div>
 
 		
