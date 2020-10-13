@@ -16,7 +16,7 @@
 
 		{ 'styleToAdd1': booleanExpToAddStyleToAdd1, 'styleToAdd2': booleanExpToAddStyleToAdd1 }
 
-	``c:class``
+	***``c:class``***
 
 		{ classToAdd: true, classToSkip: false, classWhenValIsFive: m().val==5, 'when-greater_than-5': m().val>5 }
 
