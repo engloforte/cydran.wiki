@@ -18,13 +18,16 @@
 
 	``c:class``
 
-		{ 'classToAdd': true, 'classToSkip': false, 'class-When-Val-Is-Five': m().val==5 }
+		{ classToAdd: true, classToSkip: false, classWhenValIsFive: m().val==5, 'when-greater_than-5': m().val>5 }
 
 		// When val == 0 html renders
 		<div class="classToAdd"></div>
 
 		// When val == 5 html renders
-		<div class="classToAdd class-When-Val-Is-Five"></div>
+		<div class="classToAdd classWhenValIsFive when-greater_than-5"></div>
+
+		// When val == 6 html renders
+		<div class="classToAdd when-greater_than-5"></div>
 		
 
 
