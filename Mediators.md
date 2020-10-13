@@ -20,7 +20,7 @@
 
 		// Adds classToAdd because expression is true
 		// Skips classToSkip because expression is false
-		<div c:class="{ classToAdd: true, classToSkip: false}"></div>
+		***<div c:class="{ classToAdd: true, classToSkip: false}"></div>***
 
 		// Renders
 		<div class="classToAdd"></div>
