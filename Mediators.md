@@ -17,7 +17,8 @@
 	{ 'styleToAdd1': booleanExpToAddStyleToAdd1, 'styleToAdd2': booleanExpToAddStyleToAdd1 }
 
 	``c:class``
-	{ 'classToAdd1': booleanExpToAddClassToAdd1, 'classToAdd2': booleanExpToAddClassToAdd1 }
+
+	{ 'classToAdd': true, 'classToSkip': false, 'classWhenValIsFive': m().val==5 }
 
 
 * <a id="exp-custom"></a>***``c:[custom]``*** - use of custom [ElementMediator](#concept-elemmed) functionality is availble by extending the Cydran ElementMediator.
