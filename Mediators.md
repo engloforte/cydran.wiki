@@ -18,10 +18,16 @@
 
 * 	***``c:class``***
 
-		{ classToAdd: true, classToSkip: false, classWhenValIsFive: m().val==5, 'when-greater_than-5': m().val>5 }
+		// Adds classToAdd because expression is true
+		// Skips classToSkip because expression is false
+		<div c:class="{ classToAdd: true, classToSkip: false}"></div>
 
-		// When val == 0 html renders
+		// Renders
 		<div class="classToAdd"></div>
+
+		// Notice the single quotes around 'when-greater_than-5'
+		// This is because the parser will evaluate 'when' - 'greater_than' - 5 and error out.
+		<div c:class="{ classWhenValIsFive: m().val==5, 'when-greater_than-5': m().val>5 }"></div>
 
 		// When val == 5 html renders
 		<div class="classToAdd classWhenValIsFive when-greater_than-5"></div>
@@ -43,7 +49,7 @@
 
 * <a id="exp-id"></a>***``c:id``*** - creates a programatic reference to the HTML element the attribute is attached to in a component scoped map for later use inside component logic to help avoid messy or expensive DOM traversals later in the component [lifecycle](#lifecycle).
 
-		<input type="text" c::model="{{m().address.lastName}}" c:id="lastName" />
+		<input type="text" c::model="{{m().address.lastName}}" c:id="lastName" /> 
 
 	Accessible in the component logic as:
 
