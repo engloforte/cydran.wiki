@@ -1,27 +1,20 @@
-Stage Initialization
+# Stage Initialization
 
 
 ### Placing Components
-```diff
-- text in red
-+ text in green
-! text in orange
-# text in gray
-@@ text in purple (and bold)@@
-```
-```diff
 	// Stage Setup 
-	![#f03c15](https://via.placeholder.com/200/f03c15/000000?text=+)
 		...
 		.withPrototype("k_Child", Child);
 		...
 		
 
-
+	// Child Template: t_Child
 	<template id="t_Child">
 		<span>Child Template</span>
 	</template>
 
+
+	// Child Class: c_Child
 	class c_Child extends Component {
 		constructor () {
 			const TEMPLATE = document.querySelector("#t_Child").innerHTML.trim();
@@ -29,37 +22,35 @@ Stage Initialization
 		}
 	}
 
+	// Parent Template: t_Parent
 	<template id="t_Parent">
 		<div>
-		
-			<script type="cydran/region" c:name="r_Child1">
-			<!-- Loaded Manually From Parent -->
-			</script>
+
+			<!-- Method1 - Region (Manual): r_Child1 -->
+			<script type="cydran/region" c:name="r_Child1"></script>
 			
-			<script type="cydran/region" c:name="r_Child2">
-			<!-- Loaded Manually Using Registry From Parent -->
-			</script>
+			<!-- Method2 - Region (Manual): r_Child2 -->
+			<script type="cydran/region" c:name="r_Child2"></script>
 			
-			<script type="cydran/region" c:component="k_Child">
-			<!-- Auto Load From DirectRegistry-->
-			</script>
+			<!-- Method3 - Load from Registry: k_Child -->
+			<script type="cydran/region" c:component="k_Child"></script>
 				
 		</div>
 	</template>
 
+	// Parent Class: c_Parent
 	class c_Parent extends Component {
 		constructor() {
 			const TEMPLATE = document.querySelector("#t_Parent").innerHTML.trim();
 			super(TEMPLATE);
 			
-			// Load r_Child1 Manually
-			let Child1 = new Child();
-			this.setChild("r_Child1", Child1);
+			// Method1 - Instantiate Child and Load Region r_Child1
+			this.setChild("r_Child1", new Child());
 			
-			// Load Manually from Registry
+			// Method2 - Load Region r_Child2 from Registry
 			this.setChildFromRegistry("r_Child2", "k_Child");
 			
-			// 
+			// Method3 - Auto Loaded from Registry
+			// Nothing required here because the "c:component" auto loads key "k_Child" into the unnamed region
 		}
 	}
-```
