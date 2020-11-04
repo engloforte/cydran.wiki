@@ -51,6 +51,7 @@
 			this.setChildFromRegistry("r_Region2", "k_Child");
 			
 			// Method3 - Auto Loaded from Registry
-			// Nothing required here because the "c:component" auto loads key "k_Child" into the unnamed region
+			// Nothing required here because the "c:component" 
+			//     auto loads key "k_Child" into the unnamed region
 		}
 	}
