@@ -2,7 +2,7 @@
 
 
 ### Placing Components
-	// Stage Setup 
+	// Stage (Registry) Setup 
 		...
 		.withPrototype("k_Child", Child);
 		...
