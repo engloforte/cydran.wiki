@@ -2,7 +2,7 @@ Stage Initialization
 
 
 ### Placing Components
-- ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) `asdf`
+- ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=k_Child) `asdf`
 	// Stage Setup 
 	![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+)
 		...
