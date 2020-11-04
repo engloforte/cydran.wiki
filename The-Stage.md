@@ -5,20 +5,20 @@
 
 A Parent template will have Regions where it can place "child" components.  The following pseudo code shows how to place components 3 different ways.
 ```javascript
-	// Stage/Registry Setup (typically in Main.js)
+	// Stage/Registry Setup (e.g. in Main.js)
 		...
 		.withPrototype("k_Child", Child);
 		...
 ```
 
 ```html
-	// Child Template: t_Child (typically in child.js)
+	// Child Template: t_Child (e.g. in child.js)
 	<template id="t_Child">
 		<span>Child Template</span>
 	</template>
 ```
 ```javascript
-	// Child Class: c_Child (typically in child.html)
+	// Child Class: c_Child (e.g. in child.html)
 	class c_Child extends Component {
 		constructor () {
 			const TEMPLATE = document.querySelector("#t_Child").innerHTML.trim();
@@ -28,7 +28,7 @@ A Parent template will have Regions where it can place "child" components.  The 
 ```
 
 ```html
-	// Parent Template: t_Parent (typically in parent.html)
+	// Parent Template: t_Parent (e.g. in parent.html)
 	<template id="t_Parent">
 		<div>
 
@@ -45,7 +45,7 @@ A Parent template will have Regions where it can place "child" components.  The 
 	</template>
 ```
 ```javascript
-	// Parent Class: c_Parent (typically in parent.js)
+	// Parent Class: c_Parent (e.g. in parent.js)
 	class c_Parent extends Component {
 		constructor() {
 			const TEMPLATE = document.querySelector("#t_Parent").innerHTML.trim();
