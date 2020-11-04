@@ -5,7 +5,7 @@
 
 ### Components (children) are placed into Regions (of the Parent Template)
 
-A Parent template will have Regions where it can place "child" components.  The following pseudo code shows how to place components 3 different ways. 
+A Parent template will have Regions where "child" components may be placed.  The following example shows how to place components 3 different ways. 
 
 NOTE: This illustration uses pieces of code from multiple files.  They could all be in the same file, but best practices break them into different files.
 ```javascript
