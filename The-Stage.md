@@ -26,14 +26,14 @@
 	<template id="t_Parent">
 		<div>
 
-			<!-- Method1 - Region (Manual): r_Child1 -->
-			<script type="cydran/region" c:name="r_Child1"></script>
+			<!-- Method1 - Region (Manual): r)Region1 -->
+	Region 1	<script type="cydran/region" c:name="r_Region1"></script>
 			
-			<!-- Method2 - Region (Manual): r_Child2 -->
-			<script type="cydran/region" c:name="r_Child2"></script>
+	Region 2	<!-- Method2 - Region (Manual): r_Region2 -->
+			<script type="cydran/region" c:name="r_Region2"></script>
 			
 			<!-- Method3 - Load from Registry: k_Child -->
-			<script type="cydran/region" c:component="k_Child"></script>
+	Region 3	<script type="cydran/region" c:component="k_Child"></script>
 				
 		</div>
 	</template>
@@ -44,11 +44,11 @@
 			const TEMPLATE = document.querySelector("#t_Parent").innerHTML.trim();
 			super(TEMPLATE);
 			
-			// Method1 - Instantiate Child and Load Region r_Child1
-			this.setChild("r_Child1", new Child());
+			// Method1 - Instantiate Child and Load Region r_Region1
+			this.setChild("r_Region1", new Child());
 			
-			// Method2 - Load Region r_Child2 from Registry
-			this.setChildFromRegistry("r_Child2", "k_Child");
+			// Method2 - Load Region r_Region2 from Registry
+			this.setChildFromRegistry("r_Region2", "k_Child");
 			
 			// Method3 - Auto Loaded from Registry
 			// Nothing required here because the "c:component" auto loads key "k_Child" into the unnamed region
