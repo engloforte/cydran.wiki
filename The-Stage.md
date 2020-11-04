@@ -17,7 +17,7 @@ A Parent template will have Regions where it can place "child" components.  The 
 		<span>Child Template</span>
 	</template>
 ```
-
+```javascript
 	// Child Class: c_Child (typically in child.html)
 	class c_Child extends Component {
 		constructor () {
@@ -25,7 +25,9 @@ A Parent template will have Regions where it can place "child" components.  The 
 			super(TEMPLATE);
 		}
 	}
+```
 
+```html
 	// Parent Template: t_Parent (typically in parent.html)
 	<template id="t_Parent">
 		<div>
@@ -41,7 +43,8 @@ A Parent template will have Regions where it can place "child" components.  The 
 				
 		</div>
 	</template>
-
+```
+```javascript
 	// Parent Class: c_Parent (typically in parent.js)
 	class c_Parent extends Component {
 		constructor() {
@@ -59,3 +62,4 @@ A Parent template will have Regions where it can place "child" components.  The 
 			//     auto loads key "k_Child" into the unnamed region
 		}
 	}
+```
