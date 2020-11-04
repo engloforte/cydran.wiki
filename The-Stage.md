@@ -1,7 +1,7 @@
 # Stage Initialization
 
 
-### Placing Components
+### Placing Components (children) into Regions (of the Parent Template)
 
 A Parent template will have Regions where it can place "child" components.  The following pseudo code shows how to place components 3 different ways. 
 
