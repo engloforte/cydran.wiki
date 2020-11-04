@@ -2,6 +2,9 @@
 
 
 ### Placing Components
+
+A Parent template will have Regions where it can place "child" components.  The following pseudo code shows how to place components 3 different ways.
+
 	// Stage (Registry) Setup 
 		...
 		.withPrototype("k_Child", Child);
