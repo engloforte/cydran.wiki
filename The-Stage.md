@@ -11,6 +11,7 @@ A Parent template will have Regions where it can place "child" components.  The 
 		...
 		
 
+
 	// Child Template: t_Child (typically in child.js)
 	<template id="t_Child">
 		<span>Child Template</span>
