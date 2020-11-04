@@ -4,19 +4,19 @@
 ### Placing Components
 
 A Parent template will have Regions where it can place "child" components.  The following pseudo code shows how to place components 3 different ways.
-
+```javascript
 	// Stage/Registry Setup (typically in Main.js)
 		...
 		.withPrototype("k_Child", Child);
 		...
-		
+```
 
-
+```html
 	// Child Template: t_Child (typically in child.js)
 	<template id="t_Child">
 		<span>Child Template</span>
 	</template>
-
+```
 
 	// Child Class: c_Child (typically in child.html)
 	class c_Child extends Component {
