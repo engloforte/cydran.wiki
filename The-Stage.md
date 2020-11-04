@@ -29,7 +29,7 @@ A Parent template will have Regions where it can place "child" components.  The 
 	<template id="t_Parent">
 		<div>
 
-			<!-- Method1 - Region (Manual): r)Region1 -->
+			<!-- Method1 - Region (Manual): r_Region1 -->
 	Region 1	<script type="cydran/region" c:name="r_Region1"></script>
 			
 	Region 2	<!-- Method2 - Region (Manual): r_Region2 -->
