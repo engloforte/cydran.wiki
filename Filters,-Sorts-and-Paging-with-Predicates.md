@@ -1,4 +1,4 @@
-# Predicates
+# Predicates, Sorts and Pages
 
 Predicates are used to filter, sort and page list data.
 
