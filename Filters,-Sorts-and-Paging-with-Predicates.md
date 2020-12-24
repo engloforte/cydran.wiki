@@ -7,9 +7,9 @@ Predicates are used to filter, sort and page list data.
 
 •	p(n) - utilized in special context of predicate expression formulation to indicate a parameter value representation supplied as an indexed argument to be evaluated as part of the predicate expression.
 
- a(), b() - sort parameters
+•	a(), b() - sort parameters
 
-m()
+•	m() - Access to the onbject data
 
 .withPredicate("$index >= p(0) && $index < p(1)", "m().value0" /*p(0)*/, "m().value1" /*p(1)*/)
 
