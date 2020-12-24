@@ -7,16 +7,18 @@ Predicates are used to filter, sort and page list data.
 
 •	p(n) - utilized in special context of predicate expression formulation to indicate a parameter value representation supplied as an indexed argument to be evaluated as part of the predicate expression.
 
-•	a(), b() - sort parameters
+•	a(), b() - sort parameters.  a and b represent the two elements that the sort function is comparing.
 
-•	m() - Access to the onbject data
+	.withSort("m().doSort(a().sortOrder, b().sortOrder)")
 
-.withPredicate("$index >= p(0) && $index < p(1)", "m().value0" /*p(0)*/, "m().value1" /*p(1)*/)
+•	m() - Access to the object data
+
+	.withPredicate("$index >= p(0) && $index < p(1)", "m().value0" /*p(0)*/, "m().value1" /*p(1)*/)
 
 
 
 In your Component:
-// https://github.com/cydran/cydran-todomvc/blob/master/js/app.js
+https://github.com/cydran/cydran-todomvc/blob/master/js/app.js
 
 this.todos = this.repo.getAll();                                   // Master List
 
@@ -34,9 +36,9 @@ this.filtered = cydran.Filters
 In Your Template:
 // https://github.com/cydran/cydran-todomvc/blob/master/index.html
 
-                                <ul class="todo-list" c:each="m().filtered.items()" c:each:mode="generated">
-                                                <template c:type="item" c:component="Todo"></template>
-                                </ul>
+	<ul class="todo-list" c:each="m().filtered.items()" c:each:mode="generated">
+		<template c:type="item" c:component="Todo"></template>
+	</ul>
 
 
         this.list = cydran.Filters
