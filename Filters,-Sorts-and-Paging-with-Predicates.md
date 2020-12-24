@@ -7,6 +7,10 @@ Predicates are used to filter, sort and page list data.
 
 •	p(n) - utilized in special context of predicate expression formulation to indicate a parameter value representation supplied as an indexed argument to be evaluated as part of the predicate expression.
 
+ a(), b() - sort parameters
+
+m()
+
 .withPredicate("$index >= p(0) && $index < p(1)", "m().value0" /*p(0)*/, "m().value1" /*p(1)*/)
 
 
@@ -33,3 +37,10 @@ In Your Template:
                                 <ul class="todo-list" c:each="m().filtered.items()" c:each:mode="generated">
                                                 <template c:type="item" c:component="Todo"></template>
                                 </ul>
+
+
+        this.list = cydran.Filters
+            .builder(this, "m().warehouse.Ingredients")
+            .withPredicate("p(0) || (!v().complete && !v().vmi)", "m().PartIssueBo.showAll")
+            .withSort("m().doSort(a().sortOrder, b().sortOrder)")
+            .build();
