@@ -15,7 +15,7 @@ Predicates are used to filter, sort and page list data.
 
 	.withPredicate("$index >= p(0) && $index < p(1)", "m().value0" /*p(0)*/, "m().value1" /*p(1)*/)
 
-
+!! use strict sometimes is not quoted correctly and should be "use strict" or 'use strict' !!
 
 In your Component:
 https://github.com/cydran/cydran-todomvc/blob/master/js/app.js
