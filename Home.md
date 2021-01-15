@@ -12,7 +12,7 @@ The Registry allows objects to request new objects without concern for configuri
 
 Components are the building blocks of the web page in Cydran.  They have one job and one job only.  It is to fill the template with javascript data and render it to the web page.  In order to do this, they listen for messages, and then take the payload from the message and update their javascript and then render the updates to the web page.
 
-Components are Configured via the Registry with static/immutable values.  After instantiation, they are initialized with variable values.
+Components are Configured via the Registry with static/immutable values.  AFTER Component instantiation, they are initialized with variable values.
 
 [The Stage](https://github.com/engloforte/cydran/wiki/Stage-Initialization)
 
