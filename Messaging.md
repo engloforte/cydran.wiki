@@ -1,4 +1,5 @@
 NOTE: DO NOT USE MESSAGING WHEN YOU SHOULD USE ASYNC OR JQUERY DEFERRED CALLS!
+NOTE: If the messaging is starting to seem really hard to get back to the originator, then it may be time for async calls!
 
 Messaging allows Components and other JavaScript Objects to communicate.  When a message is broadcast, it **immediately ** executes all registered functions.  If no functions are registered, no functions are executed. The function's only parameter is the payload from the message.
 
