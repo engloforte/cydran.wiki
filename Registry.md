@@ -2,6 +2,15 @@
 The registry is a global utility that allows easy access to functions, objects and properties from any Curran object..
 The registry key is unique and if a duplicate key is added it will... 
 
+	// Sample Registration of MyClass using myKey:
+	builder.withSingleton('ConstructorParam1', ConstructorParam1, /* No Constructor Paramters */)
+	builder.withSingleton('myKey', MyClass, [ 'ConstructorParam1' ]) // One constructor Parameter
+
+
+	// The above code is similar to the following.
+	window.ConstructorParam1 = new ConstructorParam1();
+	window.myKey = new MyClass(window.ConstructorParam1)
+
 ### Objects
 
 ``WithSingleton`` - registers a new utility.  The first get call will instantiate a new object and return it.  All subsequent calls return the original object.
